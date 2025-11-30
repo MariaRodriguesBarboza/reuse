@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- 🔹 Título e SEO -->
+    <title>Reuse Brechó Digital</title>
+    <meta name="description" content="Garimpo fashion com propósito — peças únicas, preços justos e impacto positivo." />
+    <meta name="author" content="Reuse Brechó Digital" />
+    <meta name="theme-color" content="#f43f5e" />
+
+    <!-- 🔹 Ícones -->
+    <link rel="icon" type="image/png" href="/assets/logo-BKAjqjpl.png" />
+    <link rel="apple-touch-icon" href="/assets/logo-BKAjqjpl.png" />
+
+    <!-- 🔹 Fonte e Tailwind base -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- 🔹 Script principal React -->
+
+    <!-- 🔹 Tema Dark/Light automático -->
+    <script>
+      (function () {
+        const prefersDark =
+          window.matchMedia &&
+          window.matchMedia("(prefers-color-scheme: dark)").matches;
+        const storedTheme = localStorage.getItem("theme");
+        if (storedTheme === "dark" || (!storedTheme && prefersDark)) {
+          document.documentElement.classList.add("dark");
+        } else {
+          document.documentElement.classList.remove("dark");
+        }
+      })();
+    </script>
+
+    <style>
+      body {
+        font-family: "Inter", system-ui, sans-serif;
+        transition: background-color 0.3s, color 0.3s;
+      }
+    </style>
+    <script type="module" crossorigin src="/assets/index-C9SLvxAM.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-D8P90sh9.css">
+  </head>
+
+  <body class="bg-neutral-50 dark:bg-neutral-900 text-neutral-900 dark:text-neutral-100 min-h-screen">
+    <!-- 🔹 Container principal do React -->
+    <div id="root"></div>
+
+    <!-- 🔹 Script para menu mobile -->
+    <script>
+      // Controle do menu mobile simples (sem dependências)
+      document.addEventListener("click", (e) => {
+        const menu = document.getElementById("mobile-menu");
+        const toggle = document.getElementById("menu-toggle");
+
+        if (toggle && toggle.contains(e.target)) {
+          menu?.classList.toggle("hidden");
+        } else if (menu && !menu.contains(e.target)) {
+          menu.classList.add("hidden");
+        }
+      });
+      
+      // 🌙 Ativa o dark mode baseado no sistema do usuário
+      if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
+        document.documentElement.classList.add('dark');
+      }    
+   </script>
+  </body>
+</html>
